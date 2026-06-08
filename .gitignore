@@ -1,0 +1,14 @@
+﻿# Node / Python / etc
+node_modules/
+venv/
+__pycache__/
+*.pyc
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Codex / work dirs
+outputs/
+work/
